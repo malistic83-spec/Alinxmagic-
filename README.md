@@ -1,2 +1,2 @@
-# Alinxmagic-
+# Alinxmagic
 Alinxmagic movie creation website 
