@@ -1,0 +1,8 @@
+{
+  "name": "alinxmagic",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "appwrite": "^21.0.0"
+  }
+}
